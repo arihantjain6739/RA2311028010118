@@ -1,0 +1,10 @@
+{
+  "name": "ra2311028010118-notification-system",
+  "private": true,
+  "workspaces": ["logger", "backend", "frontend"],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "install:all": "npm install"
+  }
+}

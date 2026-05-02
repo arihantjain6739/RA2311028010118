@@ -1,0 +1,67 @@
+# Node
+node_modules/
+.npm/
+
+# Build outputs
+frontend/.next/
+frontend/out/
+frontend/dist/
+backend/dist/
+backend/.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env*
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Misc
+*.local
+*.cache
+*.coverage
+coverage/
+
+# Test snapshots
+*.snap
+
+# Package locks
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Temporary
+*.tmp
+*.bak
+*.old
+
+# System
+*.orig
+
+# VS Code workspace
+*.code-workspace
+
+# Copilot/AI
+copilot-transcripts/
